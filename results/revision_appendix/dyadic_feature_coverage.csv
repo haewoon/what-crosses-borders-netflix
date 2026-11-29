@@ -1,0 +1,9 @@
+variable,n_pairs,n_nonmissing,coverage_rate
+Log_Dist_Geo,5488,5488,1.0
+Dist_Hofstede,5488,4770,0.8691690962099126
+Lang_Match,5488,5488,1.0
+Log_LLS_Max,5488,4879,0.889030612244898
+Log_SCI,5488,5016,0.9139941690962099
+Log_Trade,5488,5488,1.0
+Colonial_Tie,5488,5488,1.0
+Religion_Match,5488,5488,1.0

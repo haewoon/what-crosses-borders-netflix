@@ -1,0 +1,431 @@
+{
+  "The Suit|Films": {
+    "found": true,
+    "countries": [
+      "XI"
+    ],
+    "id": 1499447,
+    "match_type": "movie (scored)",
+    "match_score": 216.0,
+    "search_query": "The Suit",
+    "title": "The Suit"
+  },
+  "The Great British Baking Show|TV": {
+    "found": true,
+    "id": 87012,
+    "title": "The Great British Bake Off",
+    "countries": [
+      "GB"
+    ],
+    "release_date": "2017-08-29",
+    "match_type": "tv (scored)",
+    "match_score": 186.0,
+    "search_query": "The Great British Bake Off"
+  },
+  "Luccas Neto in: A Bab\u00e1 Opera\u00e7\u00e3o Game Over|Films": {
+    "found": true,
+    "id": 703859,
+    "title": "Luccas Neto in: The Magical Hotel",
+    "countries": [
+      "BR"
+    ],
+    "release_date": "2020-05-01",
+    "match_type": "movie (scored)",
+    "match_score": 102.0,
+    "search_query": "Luccas Neto in"
+  },
+  "Tazza: The Poker Queen|Films": {
+    "found": true,
+    "countries": [],
+    "id": 892856,
+    "match_type": "movie (scored)",
+    "match_score": 112.0,
+    "search_query": "Tazza",
+    "title": "Female Tazza"
+  },
+  "Doraemon: Nobita\u2019s Earth Symphony|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 299627,
+    "match_type": "tv (scored)",
+    "match_score": 93.0,
+    "search_query": "Doraemon",
+    "name": "Doraemon Specials"
+  },
+  "Luccas Neto: Pr\u00edncipe Lu e a Lenda do Drag\u00e3o|Films": {
+    "found": true,
+    "countries": [
+      "BR"
+    ],
+    "id": 703859,
+    "match_type": "movie (scored)",
+    "match_score": 102.0,
+    "search_query": "Luccas Neto",
+    "title": "Luccas Neto in: The Magical Hotel"
+  },
+  "30 for 30: O.J.: Made in America|TV": {
+    "found": true,
+    "countries": [],
+    "id": 1342406,
+    "match_type": "movie (scored)",
+    "match_score": 101.0,
+    "search_query": "30 for 30",
+    "title": "30 for 30: Breakaway"
+  },
+  "Kevin Hart: The Kennedy Center Mark Twain Prize for American Humor|TV": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 592136,
+    "match_type": "movie (scored)",
+    "match_score": 75.0,
+    "search_query": "Kevin Hart",
+    "title": "Kevin Hart: Irresponsible"
+  },
+  "Godzilla: Resurgence|Films": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 227078,
+    "match_type": "tv (scored)",
+    "match_score": 69.0,
+    "search_query": "Godzilla",
+    "name": "Godzilla Tales"
+  },
+  "Codename: Tiranga|Films": {
+    "found": true,
+    "countries": [
+      "PL"
+    ],
+    "id": 1215358,
+    "match_type": "movie (scored)",
+    "match_score": 120.0,
+    "search_query": "Codename",
+    "title": "Codename: Devil"
+  },
+  "Kumanthong 2: Jackpot Island|Films": {
+    "found": true,
+    "countries": [
+      "VN"
+    ],
+    "id": 1013665,
+    "match_type": "movie (scored)",
+    "match_score": 56.0,
+    "search_query": "Kumanthong 2: Jackpot Island",
+    "title": "Jackpot Island - Kumanthong Returns"
+  },
+  "Dances With the Jackals 6|Films": {
+    "found": true,
+    "countries": [
+      "TR"
+    ],
+    "id": 976745,
+    "match_type": "movie (scored)",
+    "match_score": 56.0,
+    "search_query": "Dances With the Jackals 6",
+    "title": "Dance with the Jackals 6"
+  },
+  "Fear Street Part 3: 1666|Films": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 591273,
+    "match_type": "movie (scored)",
+    "match_score": 154.0,
+    "search_query": "Fear Street",
+    "title": "Fear Street: 1994"
+  },
+  "Fear Street Part 2: 1978|Films": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 591273,
+    "match_type": "movie (scored)",
+    "match_score": 154.0,
+    "search_query": "Fear Street",
+    "title": "Fear Street: 1994"
+  },
+  "Mamonas Assassinas: O Filme|Films": {
+    "found": true,
+    "countries": [
+      "BR"
+    ],
+    "id": 1169900,
+    "match_type": "movie (scored)",
+    "match_score": 138.0,
+    "search_query": "Mamonas Assassinas",
+    "title": "Mamonas Assassinas: The Movie"
+  },
+  "Ali Congun: Love Angeles|TV": {
+    "found": true,
+    "countries": [
+      "TR"
+    ],
+    "id": 1511777,
+    "match_type": "movie (scored)",
+    "match_score": 129.0,
+    "search_query": "Ali Congun",
+    "title": "Ali Congun - Heartbreak"
+  },
+  "Vy\u0161ehrad: Fylm|Films": {
+    "found": true,
+    "countries": [
+      "CZ"
+    ],
+    "id": 853900,
+    "match_type": "movie (scored)",
+    "match_score": 128.0,
+    "search_query": "Vy\u0161ehrad",
+    "title": "Vy\u0161ehrad: Seryj\u00e1l"
+  },
+  "Fathers & Daughters|Films": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 1013951,
+    "match_type": "movie (scored)",
+    "match_score": 68.0,
+    "search_query": "Fathers & Daughters",
+    "title": "Strong Fathers, Strong Daughters"
+  },
+  "Seiji Oda|Films": {
+    "found": true,
+    "countries": [],
+    "id": 1074936,
+    "match_type": "movie (scored)",
+    "match_score": 60.0,
+    "search_query": "Seiji Oda",
+    "title": "Odadoushikai Oda Seiji"
+  },
+  "Kingdom 3: The Flame of Destiny|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 1061181,
+    "match_type": "movie (scored)",
+    "match_score": 64.0,
+    "search_query": "Kingdom 3: The Flame of Destiny",
+    "title": "Kingdom III: The Flame of Destiny"
+  },
+  "M\u00fcsl\u00fcm: Voice of Pain|Films": {
+    "found": true,
+    "countries": [],
+    "id": 955257,
+    "match_type": "movie (scored)",
+    "match_score": 98.0,
+    "search_query": "M\u00fcsl\u00fcm",
+    "title": "M\u00fcsl\u00fcm Baba Belgeseli"
+  },
+  "On My Own Way|Films": {
+    "found": true,
+    "countries": [],
+    "id": 1612704,
+    "match_type": "movie (scored)",
+    "match_score": 65.0,
+    "search_query": "On My Own Way",
+    "title": "In My Own Way"
+  },
+  "Women & Life|Films": {
+    "found": true,
+    "countries": [],
+    "id": 951059,
+    "match_type": "movie (scored)",
+    "match_score": 58.0,
+    "search_query": "Women & Life",
+    "title": "Women of My Life"
+  },
+  "My Heroine|Films": {
+    "found": true,
+    "countries": [
+      "CN"
+    ],
+    "id": 1380356,
+    "match_type": "movie (scored)",
+    "match_score": 76.0,
+    "search_query": "My Heroine",
+    "title": "My Super Heroine"
+  },
+  "Erdal ile Ece|Films": {
+    "found": true,
+    "countries": [
+      "TR"
+    ],
+    "id": 952063,
+    "match_type": "movie (scored)",
+    "match_score": 76.0,
+    "search_query": "Erdal ile Ece",
+    "title": "Erdal and Ece"
+  },
+  "What Happens to Our Nest Egg!?|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 704035,
+    "match_type": "movie (scored)",
+    "match_score": 60.0,
+    "search_query": "What Happens to Our Nest Egg!?",
+    "title": "What Happened to Our Nest Egg!?"
+  },
+  "Crayon Shinchan the Movie: The Tornado Legend of Ninja Mononoke|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 955666,
+    "match_type": "movie (scored)",
+    "match_score": 68.0,
+    "search_query": "Crayon Shinchan the Movie: The Tornado Legend of Ninja Mononoke",
+    "title": "Crayon Shin-chan the Movie: The Tornado Legend of Ninja Mononoke"
+  },
+  "Dying for Chocolate: A Curious Caterer Mystery|Films": {
+    "found": true,
+    "countries": [
+      "CA",
+      "US"
+    ],
+    "id": 936897,
+    "match_type": "movie (scored)",
+    "match_score": 120.0,
+    "search_query": "Dying for Chocolate",
+    "title": "Curious Caterer: Dying for Chocolate"
+  },
+  "Crayon Shin-chan the Movie: Crash! Rakuga-Kingdom and Almost Four Heroes|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 955666,
+    "match_type": "movie (scored)",
+    "match_score": 152.0,
+    "search_query": "Crayon Shin-chan the Movie",
+    "title": "Crayon Shin-chan the Movie: The Tornado Legend of Ninja Mononoke"
+  },
+  "Crayon Shin-chan the Movie: Shrouded in Mystery! The Flowers of Tenkasu Academy|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 955666,
+    "match_type": "movie (scored)",
+    "match_score": 160.0,
+    "search_query": "Crayon Shin-chan the Movie",
+    "title": "Crayon Shin-chan the Movie: The Tornado Legend of Ninja Mononoke"
+  },
+  "Crayon Shin-chan the Movie: The Storm Called: Operation Golden Spy|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 955666,
+    "match_type": "movie (scored)",
+    "match_score": 160.0,
+    "search_query": "Crayon Shin-chan the Movie",
+    "title": "Crayon Shin-chan the Movie: The Tornado Legend of Ninja Mononoke"
+  },
+  "Crayon Shin-chan the Movie: Roar! Kasukabe Animal Kingdom|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 955666,
+    "match_type": "movie (scored)",
+    "match_score": 160.0,
+    "search_query": "Crayon Shin-chan the Movie",
+    "title": "Crayon Shin-chan the Movie: The Tornado Legend of Ninja Mononoke"
+  },
+  "Fear Street Part 1: 1994|Films": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 591273,
+    "match_type": "movie (scored)",
+    "match_score": 154.0,
+    "search_query": "Fear Street",
+    "title": "Fear Street: 1994"
+  },
+  "Unmet A Neurosurgeon's Diary|TV": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 249929,
+    "match_type": "tv (scored)",
+    "match_score": 81.0,
+    "search_query": "Unmet A Neurosurgeon's Diary",
+    "name": "Unmet: Diary of a Neurosurgeon"
+  },
+  "Fien en Teun Gaan Kamperen|Films": {
+    "found": true,
+    "countries": [],
+    "id": 1075885,
+    "match_type": "movie (scored)",
+    "match_score": 84.0,
+    "search_query": "Fien en Teun Gaan Kamperen",
+    "title": "Fien & Teun gaan kamperen"
+  },
+  "The Chaos Class Goes to Cyprus: Summer Games|Films": {
+    "found": true,
+    "countries": [
+      "TR",
+      "US"
+    ],
+    "id": 859546,
+    "match_type": "movie (scored)",
+    "match_score": 84.0,
+    "search_query": "The Chaos Class Goes to Cyprus: Summer Games",
+    "title": "The Chaos Class: Summer Games"
+  },
+  "Doraemon the Movie: Nobita's New Dinosaur|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 682153,
+    "match_type": "movie (scored)",
+    "match_score": 56.0,
+    "search_query": "Doraemon the Movie: Nobita's New Dinosaur",
+    "title": "Doraemon: Nobita's New Dinosaur"
+  },
+  "Fireplace for Your Home: Classic Crackling Fireplace|TV": {
+    "found": true,
+    "id": 1395160,
+    "title": "Fireplace for Your Home: Crackling Fireplace with Music",
+    "countries": [],
+    "release_date": null,
+    "match_type": "movie (scored)",
+    "match_score": 109.0,
+    "search_query": "Fireplace for Your Home"
+  },
+  "Rebel Moon \u2014 Part One: Director\u2019s Cut|Films": {
+    "found": true,
+    "countries": [
+      "US"
+    ],
+    "id": 848326,
+    "match_type": "movie (scored)",
+    "match_score": 162.0,
+    "search_query": "Rebel Moon \u2014 Part One",
+    "title": "Rebel Moon - Part One: A Child of Fire"
+  },
+  "Crayon Shin-chan the Movie: The Legend Called: Dance! Amigo!|Films": {
+    "found": true,
+    "countries": [
+      "JP"
+    ],
+    "id": 955666,
+    "match_type": "movie (scored)",
+    "match_score": 160.0,
+    "search_query": "Crayon Shin-chan the Movie",
+    "title": "Crayon Shin-chan the Movie: The Tornado Legend of Ninja Mononoke"
+  }
+}

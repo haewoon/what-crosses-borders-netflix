@@ -1,0 +1,49 @@
+Access-stratified robustness
+============================================================
+
+
+##### Stratification: broadband_per100 #####
+
+[low] 31 markets: BD BH BO CO DO EC EG GT HN ID IN JM JO KE KW LB LK MA MY NG NI OM PE PH PK PY QA SV TH VE ZA
+  AUC fe_only=0.6431  fe_content=0.7269  content gain=+0.0838
+  * KR-Genre_drama        OR=2.07 [1.87, 2.30] p=0
+  * JP-Genre_action       OR=1.34 [1.16, 1.54] p=3.82e-05
+    JP-Genre_family       OR=1.16 [0.96, 1.40] p=0.114
+    IN-Genre_thriller     OR=1.11 [0.99, 1.25] p=0.0649
+
+[mid] 31 markets: AR AT BR BS CL CR EE HR IE IL IT LT LV MU MV MX NC PA PL RO RS RU SG SI SK TR TT TW UA UY VN
+  AUC fe_only=0.6849  fe_content=0.7548  content gain=+0.0699
+  * KR-Genre_drama        OR=1.57 [1.38, 1.77] p=1.45e-12
+  * JP-Genre_action       OR=1.69 [1.45, 1.96] p=1.39e-11
+  * JP-Genre_family       OR=1.62 [1.33, 1.98] p=1.68e-06
+    IN-Genre_thriller     OR=1.15 [0.98, 1.36] p=0.0929
+
+[high] 32 markets: AE AU BE BG CA CH CY CZ DE DK ES FI FR GB GP GR HK HU IS JP KR LU MQ MT NL NO NZ PT RE SA SE US
+  AUC fe_only=0.7025  fe_content=0.7678  content gain=+0.0653
+  * KR-Genre_drama        OR=1.54 [1.35, 1.76] p=1.23e-10
+  * JP-Genre_action       OR=1.64 [1.40, 1.92] p=1.1e-09
+  * JP-Genre_family       OR=1.87 [1.53, 2.30] p=1.9e-09
+    IN-Genre_thriller     OR=1.10 [0.90, 1.33] p=0.356
+
+##### Stratification: affordability_2023 #####
+
+[low] 31 markets: AE AT AU BE CA CH CY DE DK FI FR GB GP HK IE IL IS KR KW LU MQ MT NL NO NZ QA RE SE SG SI US
+  AUC fe_only=0.6950  fe_content=0.7579  content gain=+0.0629
+  * KR-Genre_drama        OR=1.51 [1.33, 1.73] p=8.58e-10
+  * JP-Genre_action       OR=1.64 [1.41, 1.92] p=4.3e-10
+  * JP-Genre_family       OR=1.71 [1.39, 2.09] p=2.7e-07
+  * IN-Genre_thriller     OR=1.24 [1.06, 1.45] p=0.00777
+
+[mid] 31 markets: AR BG BH BR BS CL CO CR CZ EE ES GR HR HU IT JP LT LV NC OM PA PL PT RO RS SA SK TR TT TW UY
+  AUC fe_only=0.6746  fe_content=0.7553  content gain=+0.0807
+  * KR-Genre_drama        OR=1.63 [1.44, 1.84] p=8.88e-15
+  * JP-Genre_action       OR=1.71 [1.46, 2.00] p=1.5e-11
+  * JP-Genre_family       OR=1.80 [1.47, 2.20] p=1.17e-08
+  * IN-Genre_thriller     OR=1.25 [1.05, 1.48] p=0.0107
+
+[high] 31 markets: BD BO DO EC EG GT HN ID IN JM JO KE LB LK MA MU MV MX MY NG NI PE PH PK PY SV TH UA VE VN ZA
+  AUC fe_only=0.6452  fe_content=0.7279  content gain=+0.0827
+  * KR-Genre_drama        OR=2.03 [1.83, 2.25] p=0
+  * JP-Genre_action       OR=1.31 [1.15, 1.51] p=9.86e-05
+    JP-Genre_family       OR=1.16 [0.96, 1.39] p=0.116
+    IN-Genre_thriller     OR=1.04 [0.93, 1.18] p=0.477

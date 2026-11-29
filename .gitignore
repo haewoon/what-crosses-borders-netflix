@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+.DS_Store
+._*
+data/cache/*.pkl
+data/cache/metadata_progress.json
+data/processed/tmdb_full_metadata.jsonl
+# raw inputs that users download themselves (see README.md); not redistributed
+data/raw/
+data/external/countries_rest.json
+data/external/hofstede_official_2015.csv
+data/external/social_connectedness_index.csv
+data/external/similarities_1.0.tsv
+data/external/Gravity_*.zip

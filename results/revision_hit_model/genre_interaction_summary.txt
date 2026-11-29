@@ -1,0 +1,111 @@
+Genre × Origin and Genre × Consumer Interaction Analysis
+============================================================
+
+Panel: N=1,134,151, origins=59, consumers=94
+Hit rate: 0.1528
+
+Q1: Origin × Genre interactions (KR, JP, IN)
+Spec: FE_origin + FE_consumer + top12genres + admin + intrinsic_extra + dyadic + (origin × genre)
+Reference origin: US; positive interaction OR means: holding origin FE and genre main effect fixed,
+the (origin, genre) cell has higher hit propensity than baseline.
+
+
+--- KR (significant interactions p<0.05) ---
+  Genre_drama               OR=1.77 [95% CI 1.65, 1.89] p=0.0000
+  Genre_animation           OR=1.49 [95% CI 1.26, 1.77] p=0.0000
+  Genre_adventure           OR=1.43 [95% CI 1.25, 1.64] p=0.0000
+  Genre_crime               OR=0.91 [95% CI 0.85, 0.97] p=0.0046
+  Genre_comedy              OR=0.90 [95% CI 0.84, 0.95] p=0.0002
+  Genre_mystery             OR=0.75 [95% CI 0.70, 0.80] p=0.0000
+  Genre_horror              OR=0.73 [95% CI 0.62, 0.86] p=0.0001
+  Genre_action              OR=0.69 [95% CI 0.63, 0.76] p=0.0000
+  Genre_romance             OR=0.43 [95% CI 0.37, 0.50] p=0.0000
+  Genre_family              OR=0.24 [95% CI 0.20, 0.30] p=0.0000
+  Genre_documentary         OR=0.19 [95% CI 0.12, 0.29] p=0.0000
+
+--- JP (significant interactions p<0.05) ---
+  Genre_documentary         OR=3.24 [95% CI 2.39, 4.40] p=0.0000
+  Genre_thriller            OR=1.63 [95% CI 1.41, 1.89] p=0.0000
+  Genre_action              OR=1.54 [95% CI 1.42, 1.68] p=0.0000
+  Genre_family              OR=1.50 [95% CI 1.34, 1.68] p=0.0000
+  Genre_horror              OR=1.44 [95% CI 1.23, 1.69] p=0.0000
+  Genre_comedy              OR=0.74 [95% CI 0.69, 0.80] p=0.0000
+  Genre_crime               OR=0.54 [95% CI 0.47, 0.61] p=0.0000
+  Genre_drama               OR=0.42 [95% CI 0.39, 0.45] p=0.0000
+  Genre_romance             OR=0.30 [95% CI 0.25, 0.36] p=0.0000
+  Genre_mystery             OR=0.27 [95% CI 0.23, 0.31] p=0.0000
+
+--- IN (significant interactions p<0.05) ---
+  Genre_horror              OR=1.22 [95% CI 1.03, 1.44] p=0.0185
+  Genre_thriller            OR=1.15 [95% CI 1.06, 1.25] p=0.0006
+  Genre_drama               OR=0.89 [95% CI 0.83, 0.96] p=0.0017
+  Genre_family              OR=0.77 [95% CI 0.67, 0.89] p=0.0003
+  Genre_crime               OR=0.74 [95% CI 0.69, 0.81] p=0.0000
+  Genre_comedy              OR=0.69 [95% CI 0.64, 0.75] p=0.0000
+  Genre_adventure           OR=0.68 [95% CI 0.59, 0.79] p=0.0000
+  Genre_mystery             OR=0.61 [95% CI 0.54, 0.70] p=0.0000
+  Genre_documentary         OR=0.58 [95% CI 0.47, 0.71] p=0.0000
+  Genre_action              OR=0.58 [95% CI 0.53, 0.63] p=0.0000
+  Genre_romance             OR=0.42 [95% CI 0.39, 0.47] p=0.0000
+  Genre_animation           OR=0.35 [95% CI 0.22, 0.55] p=0.0000
+
+
+Q2: Consumer × Genre interactions (anchor markets)
+Reference consumer: US; positive interaction OR means: market consumes genre disproportionately
+from foreign origins compared to baseline market consumption pattern.
+
+
+--- KR (significant interactions p<0.05) ---
+  Genre_action              OR=1.72 [95% CI 1.44, 2.05] p=0.0000
+  Genre_thriller            OR=1.62 [95% CI 1.36, 1.93] p=0.0000
+  Genre_horror              OR=1.48 [95% CI 1.15, 1.90] p=0.0021
+  Genre_drama               OR=0.75 [95% CI 0.64, 0.89] p=0.0009
+  Genre_comedy              OR=0.68 [95% CI 0.56, 0.83] p=0.0001
+  Genre_mystery             OR=0.58 [95% CI 0.45, 0.73] p=0.0000
+  Genre_family              OR=0.53 [95% CI 0.38, 0.74] p=0.0002
+  Genre_documentary         OR=0.27 [95% CI 0.16, 0.46] p=0.0000
+
+--- JP (significant interactions p<0.05) ---
+  Genre_horror              OR=1.92 [95% CI 1.51, 2.45] p=0.0000
+  Genre_adventure           OR=1.66 [95% CI 1.35, 2.04] p=0.0000
+  Genre_thriller            OR=1.42 [95% CI 1.19, 1.70] p=0.0001
+  Genre_action              OR=1.25 [95% CI 1.04, 1.50] p=0.0176
+  Genre_mystery             OR=0.77 [95% CI 0.61, 0.96] p=0.0181
+  Genre_romance             OR=0.60 [95% CI 0.45, 0.79] p=0.0003
+  Genre_animation           OR=0.59 [95% CI 0.40, 0.85] p=0.0055
+  Genre_documentary         OR=0.20 [95% CI 0.11, 0.37] p=0.0000
+
+--- IN (significant interactions p<0.05) ---
+  Genre_thriller            OR=0.71 [95% CI 0.58, 0.87] p=0.0008
+  Genre_documentary         OR=0.67 [95% CI 0.47, 0.95] p=0.0266
+  Genre_family              OR=0.66 [95% CI 0.48, 0.92] p=0.0133
+
+--- US (significant interactions p<0.05) ---
+  Genre_animation           OR=1.48 [95% CI 1.06, 2.07] p=0.0222
+  Genre_action              OR=1.28 [95% CI 1.02, 1.60] p=0.0308
+  Genre_drama               OR=0.75 [95% CI 0.63, 0.89] p=0.0013
+  Genre_comedy              OR=0.64 [95% CI 0.52, 0.79] p=0.0000
+  Genre_romance             OR=0.58 [95% CI 0.41, 0.81] p=0.0013
+
+--- MX (significant interactions p<0.05) ---
+  Genre_family              OR=1.62 [95% CI 1.31, 2.00] p=0.0000
+  Genre_drama               OR=1.45 [95% CI 1.27, 1.65] p=0.0000
+  Genre_romance             OR=0.80 [95% CI 0.67, 0.96] p=0.0184
+  Genre_documentary         OR=0.62 [95% CI 0.47, 0.81] p=0.0005
+
+--- BR (significant interactions p<0.05) ---
+  Genre_family              OR=1.66 [95% CI 1.35, 2.03] p=0.0000
+  Genre_animation           OR=1.48 [95% CI 1.19, 1.83] p=0.0003
+  Genre_action              OR=1.19 [95% CI 1.03, 1.38] p=0.0167
+  Genre_drama               OR=1.19 [95% CI 1.05, 1.34] p=0.0070
+  Genre_documentary         OR=0.31 [95% CI 0.23, 0.43] p=0.0000
+
+--- PT (significant interactions p<0.05) ---
+  Genre_documentary         OR=1.84 [95% CI 1.48, 2.29] p=0.0000
+  Genre_romance             OR=1.37 [95% CI 1.16, 1.61] p=0.0002
+  Genre_thriller            OR=0.83 [95% CI 0.71, 0.97] p=0.0205
+
+--- BE (significant interactions p<0.05) ---
+  Genre_documentary         OR=1.51 [95% CI 1.21, 1.89] p=0.0002
+  Genre_mystery             OR=1.21 [95% CI 1.02, 1.43] p=0.0298
+  Genre_thriller            OR=0.81 [95% CI 0.69, 0.94] p=0.0054

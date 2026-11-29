@@ -1,0 +1,95 @@
+country,market_subregion,n_subregions_present,n_subregions_meaningful,total_slots
+Venezuela,South America,15,7,4706
+Mexico,Central America,15,7,4700
+Honduras,Central America,15,7,4714
+Guatemala,Central America,15,7,4709
+El Salvador,Central America,15,7,4712
+Ecuador,South America,15,7,4713
+Argentina,South America,15,6,4701
+Dominican Republic,Caribbean,15,6,4715
+Lebanon,Western Asia,15,6,4715
+Mauritius,Sub-Saharan Africa,13,6,4716
+Morocco,Northern Africa,15,6,4716
+Nicaragua,Central America,15,6,4716
+Oman,Western Asia,15,6,4713
+Panama,Central America,15,6,4714
+Paraguay,South America,15,6,4716
+Peru,South America,15,6,4711
+Portugal,Southern Europe,13,6,4717
+Saudi Arabia,Western Asia,15,6,4705
+Colombia,South America,15,6,4711
+Turkey,Western Asia,14,6,4616
+Brazil,South America,15,6,4575
+Czech Republic,Eastern Europe,13,6,4701
+Chile,South America,15,6,4714
+Kuwait,Western Asia,15,6,4710
+Costa Rica,Central America,15,6,4714
+Poland,Eastern Europe,14,5,4659
+Pakistan,Southern Asia,13,5,4706
+Réunion,Sub-Saharan Africa,15,5,4704
+Russia,Eastern Europe,10,5,700
+Kenya,Sub-Saharan Africa,14,5,4696
+Nigeria,Sub-Saharan Africa,14,5,4557
+Singapore,South-eastern Asia,15,5,4687
+New Caledonia,Oceania,15,5,4708
+Slovakia,Eastern Europe,13,5,4711
+Romania,Eastern Europe,14,5,4704
+Ukraine,Eastern Europe,14,5,4679
+Martinique,Caribbean,15,5,4714
+Luxembourg,Western Europe,15,5,4718
+Uruguay,South America,15,5,4712
+Qatar,Western Asia,15,5,4711
+Malaysia,South-eastern Asia,14,5,4664
+Jordan,Western Asia,15,5,4708
+Guadeloupe,Caribbean,15,5,4712
+Bahrain,Western Asia,15,5,4714
+Belgium,Western Europe,15,5,4710
+Bolivia,South America,15,5,4715
+Cyprus,Western Asia,13,5,4718
+France,Western Europe,15,5,4682
+Germany,Western Europe,14,5,4669
+Greece,Southern Europe,14,5,4713
+Egypt,Northern Africa,15,5,4667
+Israel,Western Asia,14,5,4708
+Italy,Southern Europe,14,5,4590
+Bulgaria,Eastern Europe,14,4,4718
+Indonesia,South-eastern Asia,14,4,4640
+Serbia,Southern Europe,14,4,4720
+Jamaica,Caribbean,15,4,4715
+South Africa,Sub-Saharan Africa,13,4,4705
+Spain,Southern Europe,14,4,4597
+Sri Lanka,Southern Asia,13,4,4709
+Switzerland,Western Europe,14,4,4697
+Thailand,South-eastern Asia,15,4,4690
+Trinidad and Tobago,Caribbean,15,4,4715
+Bangladesh,Southern Asia,13,4,4706
+United Arab Emirates,Western Asia,15,4,4713
+Bahamas,Caribbean,15,4,4711
+Austria,Western Europe,14,4,4682
+Croatia,Southern Europe,14,4,4717
+Vietnam,South-eastern Asia,14,4,4637
+India,Southern Asia,13,4,4698
+Philippines,South-eastern Asia,15,4,4703
+Finland,Northern Europe,13,4,4694
+Australia,Oceania,14,4,4711
+Maldives,Southern Asia,13,4,4710
+Malta,Southern Europe,14,4,4718
+New Zealand,Oceania,14,4,4712
+Hungary,Eastern Europe,14,4,4711
+Denmark,Northern Europe,13,3,4705
+Hong Kong,Eastern Asia,14,3,4720
+Netherlands,Western Europe,14,3,4692
+United Kingdom,Northern Europe,14,3,4701
+Iceland,Northern Europe,13,3,4716
+Latvia,Northern Europe,14,3,4720
+Sweden,Northern Europe,14,3,4693
+Taiwan,Eastern Asia,13,3,4703
+Norway,Northern Europe,13,3,4706
+Japan,Eastern Asia,14,3,4664
+Slovenia,Southern Europe,14,3,4720
+Lithuania,Northern Europe,14,3,4719
+Estonia,Northern Europe,14,3,4719
+Canada,Northern America,15,3,4704
+Ireland,Northern Europe,14,3,4695
+South Korea,Eastern Asia,14,2,4689
+United States,Northern America,14,2,4704

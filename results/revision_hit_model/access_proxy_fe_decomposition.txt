@@ -1,0 +1,25 @@
+Consumer-FE decomposition on access proxies
+============================================================
+Outcome: logit_effect_centered (consumer FE, FE-only matched model)
+N consumers: 94 (proxy coverage per predictor varies, see CSV)
+
+Univariate (standardized predictors, HC1 SEs):
+  broadband_per100         beta=+0.016 R2=0.002 p=0.513 spearman=+0.058 (n=94)
+  internet_users_pct       beta=+0.024 R2=0.006 p=0.39 spearman=+0.172 (n=93)
+  log_gdp_pc_usd           beta=+0.059 R2=0.034 p=0.0086 spearman=+0.240 (n=94)
+  price_std_usd_2023       beta=+0.066 R2=0.103 p=0.00412 spearman=+0.309 (n=93)
+  log_affordability_2023   beta=-0.043 R2=0.044 p=0.044 spearman=-0.214 (n=93)
+  ad_tier_2022             beta=-0.027 R2=0.007 p=0.415 spearman=-0.068 (n=94)
+
+Multivariate (broadband_per100 + log_affordability_2023 + ad_tier_2022):
+  n=93, R2=0.107, adj-R2=0.077
+  broadband_per100         beta=-0.029 p=0.272
+  log_affordability_2023   beta=-0.077 p=0.00202
+  ad_tier_2022             beta=-0.046 p=0.149
+
+Full set (6 predictors, collinear — reference only):
+  n=92, R2=0.234, adj-R2=0.179
+
+Reading: R2 is the share of consumer-FE variance explained by
+access measures; the residual bounds what market receptivity,
+catalog depth, and localization can carry.

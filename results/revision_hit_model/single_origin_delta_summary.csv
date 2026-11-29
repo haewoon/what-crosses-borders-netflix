@@ -1,0 +1,4 @@
+sample,comparison,n_folds,mean_delta_auc,std_delta_auc,min_delta_auc,max_delta_auc,share_positive_folds,all_folds_positive
+single_origin_grouped_title_cv,FE_plus_geography - FE_only,5,0.016604422557768173,0.0017441100172545293,0.01405408462697022,0.018287496757896426,1.0,True
+single_origin_grouped_title_cv,full_block - FE_plus_geography,5,0.008635539779728885,0.00048495625829186704,0.00798697681120708,0.009180281819201386,1.0,True
+single_origin_grouped_title_cv,full_block - FE_only,5,0.025239962337497056,0.0015232548280537993,0.02296554226435732,0.026931950087523582,1.0,True

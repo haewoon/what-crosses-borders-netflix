@@ -1,0 +1,7 @@
+dominant_language_type,matched_origin,n_titles,weekly_rows,mean_country_spread
+English,False,7,80,5.0
+English,True,1500,242171,49.128
+Non-English,False,15,115,3.066666666666667
+Non-English,True,1523,128761,27.835850295469466
+Unknown,False,496,1879,1.4556451612903225
+Unknown,True,7208,66654,4.690066592674806

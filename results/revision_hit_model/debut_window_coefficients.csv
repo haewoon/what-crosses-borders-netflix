@@ -1,0 +1,11 @@
+sample,model,term,coef,odds_ratio
+debut_window_8w_burnin12,FE_plus_geography,Log_Dist_Geo,-0.36741947789570195,0.6925190876578275
+debut_window_8w_burnin12,FE_plus_geography,Dist_Hofstede,-0.008492777368359425,0.9915431843882807
+debut_window_8w_burnin12,full_block,Log_Dist_Geo,-0.14428473022774135,0.8656412387394945
+debut_window_8w_burnin12,full_block,Dist_Hofstede,-0.006677241112530402,0.9933450021265479
+debut_window_8w_burnin12,full_block,Lang_Match,0.4203138802054739,1.522439344204702
+debut_window_8w_burnin12,full_block,Log_LLS_Max,0.06070776705644579,1.0625883454902143
+debut_window_8w_burnin12,full_block,Log_SCI,0.10067155784766184,1.1059133535449692
+debut_window_8w_burnin12,full_block,Log_Trade,0.004861843472603293,1.004873681410538
+debut_window_8w_burnin12,full_block,Colonial_Tie,-0.12459157628049222,0.8828574088666501
+debut_window_8w_burnin12,full_block,Religion_Match,0.544111807819398,1.723077278754396

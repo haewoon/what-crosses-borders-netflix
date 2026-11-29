@@ -1,0 +1,9 @@
+threshold,n_markets,markets
+0.2,6,"United States, South Korea, Japan, India, United Kingdom, Thailand"
+0.25,4,"United States, South Korea, Japan, India"
+0.3,4,"United States, South Korea, Japan, India"
+0.35,4,"United States, South Korea, Japan, India"
+0.4,4,"United States, South Korea, Japan, India"
+0.45,4,"United States, South Korea, Japan, India"
+0.5,3,"United States, South Korea, Japan"
+0.55,2,"United States, South Korea"

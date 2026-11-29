@@ -1,0 +1,11 @@
+sample,model,term,coef,odds_ratio
+steam_grouped_game_cv,FE_plus_geography,Log_Dist_Geo,-0.37095659993936503,0.6900738901575743
+steam_grouped_game_cv,FE_plus_geography,Dist_Hofstede,-0.0025929542986391375,0.9974104045036575
+steam_grouped_game_cv,full_block,Log_Dist_Geo,-0.3006267223773867,0.7403540787844897
+steam_grouped_game_cv,full_block,Dist_Hofstede,-0.0015091436966020062,0.9984919944881131
+steam_grouped_game_cv,full_block,Lang_Match,0.03778084747967675,1.038503617253054
+steam_grouped_game_cv,full_block,Log_LLS_Max,0.15597667455246667,1.1687989400135563
+steam_grouped_game_cv,full_block,Log_SCI,0.10063151821217102,1.105869074063882
+steam_grouped_game_cv,full_block,Log_Trade,-0.06536376718136504,0.9367266509794426
+steam_grouped_game_cv,full_block,Colonial_Tie,0.3234493647905677,1.3818861824002184
+steam_grouped_game_cv,full_block,Religion_Match,0.0394454777415971,1.0402337814437592

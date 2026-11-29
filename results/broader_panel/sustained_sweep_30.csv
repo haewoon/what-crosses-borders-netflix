@@ -1,0 +1,5 @@
+cutoff,spec,outcome,auc
+30,FE_only,hit,0.6701956055751764
+30,FE_only,s4,0.6741610074915618
+30,FE_content,hit,0.7422305333412039
+30,FE_content,s4,0.8289317280536456

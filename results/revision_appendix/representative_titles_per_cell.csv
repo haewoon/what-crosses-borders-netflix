@@ -1,0 +1,19 @@
+origin,genre,title,category,cb_appearances,n_titles_in_cell,n_pure_titles,other_genres
+KR,drama,Squid Game,TV,3213,458,443,"action_adventure,mystery"
+KR,drama,All of Us Are Dead,TV,617,458,443,"action_adventure,sci_fi_fantasy"
+KR,drama,Alchemy of Souls,TV,598,458,443,"action_adventure,mystery,sci_fi_fantasy"
+JP,action,Bullet Train Explosion,Films,183,140,111,"crime,drama,thriller"
+JP,action,Demon City,Films,166,140,111,"crime,fantasy,thriller"
+JP,action,Godzilla Minus One,Films,130,140,111,"horror,science_fiction"
+JP,thriller,Bullet Train Explosion,Films,183,53,46,"action,crime,drama"
+JP,thriller,Demon City,Films,166,53,46,"action,crime,fantasy"
+JP,thriller,Re/Member,Films,32,53,46,horror
+JP,family,Pokémon the Movie: Secrets of the Jungle,Films,48,48,38,"adventure,animation,fantasy"
+JP,family,STAND BY ME Doraemon 2,Films,40,48,38,"adventure,animation,comedy,drama,fantasy,science_fiction"
+JP,family,Pokémon Concierge,TV,26,48,38,animation
+IN,thriller,Jewel Thief - The Heist Begins,Films,138,128,118,action
+IN,thriller,Chor Nikal Ke Bhaga,Films,136,128,118,crime
+IN,thriller,Jawan: Extended Cut,Films,110,128,118,"action,crime"
+IN,drama,RRR (Hindi),Films,216,285,273,"action,adventure"
+IN,drama,Gangubai Kathiawadi,Films,157,285,273,"crime,history"
+IN,drama,Heeramandi: The Diamond Bazaar,TV,147,285,273,war_politics
