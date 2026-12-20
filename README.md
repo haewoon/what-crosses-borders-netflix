@@ -126,9 +126,14 @@ The appendix co-production sensitivity compares the headline results with a vers
 - **Figures.** All figures are drawn at their printed width with 9-point text and TrueType fonts (`src/visualization/paper_style.py`), as the AAAI-27 author kit requires.
 - **Title unit.** A title is one Netflix `show_title`; TV seasons are aggregated to their parent show. The 99 names that appear in both the Film and the TV charts are one title each, labelled with a single category in `cache_key` (`show_title|category`).
 
+## Code license
+
+The source code is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+It grants MIT-style permissions to independent users and excludes Anthropic and related parties as defined in Section 2. The exclusion also applies to derivative works.
+
 ## Data licenses and terms
 
-Code is MIT-licensed (see `LICENSE`). Data: Netflix Top 10 ([netflix.com/tudum/top10](https://www.netflix.com/tudum/top10)) and Steam charts (Valve) under their platform terms; content metadata derived from [TMDB](https://www.themoviedb.org) (this product uses the TMDB API but is not endorsed or certified by TMDB); CEPII Gravity, Meta Social Connectedness Index, Our World in Data, LexSim, and World Bank WDI under their respective open licenses; Netflix prices from [tompec/netflix-prices](https://github.com/tompec/netflix-prices) by [thomas.io](https://www.thomas.io) under CC BY 4.0; Hofstede dimension scores, REST Countries, and the UN M49 regions under their providers' terms; Natural Earth is public domain.
+Netflix Top 10 ([netflix.com/tudum/top10](https://www.netflix.com/tudum/top10)) and Steam charts (Valve) under their platform terms; content metadata derived from [TMDB](https://www.themoviedb.org) (this product uses the TMDB API but is not endorsed or certified by TMDB); CEPII Gravity, Meta Social Connectedness Index, Our World in Data, LexSim, and World Bank WDI under their respective open licenses; Netflix prices from [tompec/netflix-prices](https://github.com/tompec/netflix-prices) by [thomas.io](https://www.thomas.io) under CC BY 4.0; Hofstede dimension scores, REST Countries, and the UN M49 regions under their providers' terms; Natural Earth is public domain.
 
 ## Citation
 
